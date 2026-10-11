@@ -45,3 +45,10 @@ ss/
 
 # pnpm project-local store
 .pnpm-store/
+
+# start-project Ralph provider override (secret)
+.start-project/provider.ralph.env
+.start-project/provider.ralph.env.off
+
+# start-project provider yönlendirme (secret)
+.start-project/provider.env
