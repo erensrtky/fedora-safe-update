@@ -7,6 +7,13 @@ Tek bump yolu `./release` — elle `VERSION`/tag düzenlemeyin.
 
 ## [Unreleased]
 ### Fixed
+- Pending-update detection could silently miss a watched package: it only
+  fell back from `pkcon get-updates` to `dnf check-update` when `pkcon`
+  *threw*, not when it merely succeeded with an incomplete/empty result
+  (e.g. PackageKit's own cache hadn't caught up with an update Bodhi
+  already published) — no exception, so the risky state was masked as
+  "nothing pending, ok". Both tools now always run and their results are
+  unioned, so either one's blind spot doesn't silently clear the other's.
 - The "ok" state icon (`emblem-default-symbolic`) doesn't exist in the
   Adwaita icon theme and silently fell back to a broken-icon glyph.
   Switched to `object-select-symbolic` (a plain checkmark, confirmed
