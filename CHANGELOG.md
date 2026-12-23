@@ -7,6 +7,10 @@ Tek bump yolu `./release` — elle `VERSION`/tag düzenlemeyin.
 
 ## [Unreleased]
 ### Fixed
+- `metadata.json`'s declared `shell-version` range didn't cover GNOME
+  Shell 51 (shipped with Fedora 45), so the Shell silently refused to
+  load the extension at all (`State: OUT OF DATE`) — extended the range
+  to 45-51.
 - Pending-update detection could silently miss a watched package: it only
   fell back from `pkcon get-updates` to `dnf check-update` when `pkcon`
   *threw*, not when it merely succeeded with an incomplete/empty result

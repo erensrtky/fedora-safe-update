@@ -2,7 +2,7 @@
   "uuid": "fedora-safe-update@sainthardrock.github.io",
   "name": "Fedora Safe Update",
   "description": "Shows whether it's safe to update right now: kernel/mesa's Bodhi stable age and karma, and whether a pending GNOME Shell upgrade will disable any of your enabled extensions.",
-  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
   "url": "https://github.com/sainthardrock/fedora-safe-update",
   "gettext-domain": "fedora-safe-update"
 }
